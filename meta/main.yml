@@ -1,7 +1,7 @@
 galaxy_info:
-  author: your name
-  description: your role description
-  company: your company (optional)
+  role_name: rhel9_httpd
+  author: raj5401
+  description: Install and configure Apache HTTPD on RHEL 9
 
   # If the issue tracker for your role is not on github, uncomment the
   # next line and provide a value
