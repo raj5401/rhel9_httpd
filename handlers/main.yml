@@ -1,0 +1,7 @@
+---
+# handlers file for roles/rhel9_httpd
+  
+- name: Restart httpd
+  ansible.builtin.service:
+    name: httpd
+    state: restarted
